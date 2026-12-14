@@ -1,0 +1,51 @@
+category,dense_rank,player,metric_name,metric_value,qualification_filter,batting_innings,runs,balls_faced,batting_average,strike_rate,wickets,overs_bowled,economy
+Top 10 Run Scorers,1,SK Raina,Runs,4540.0,All batsmen (regular innings),157.0,4540.0,3264.0,34.14,139.09,25.0,150.33,7.4
+Top 10 Run Scorers,2,V Kohli,Runs,4418.0,All batsmen (regular innings),141.0,4418.0,3403.0,37.44,129.83,4.0,41.83,8.8
+Top 10 Run Scorers,3,RG Sharma,Runs,4207.0,All batsmen (regular innings),154.0,4207.0,3214.0,32.61,130.9,15.0,55.33,7.95
+Top 10 Run Scorers,4,G Gambhir,Runs,4132.0,All batsmen (regular innings),147.0,4132.0,3316.0,31.54,124.61,,,
+Top 10 Run Scorers,5,DA Warner,Runs,4014.0,All batsmen (regular innings),114.0,4014.0,2824.0,40.55,142.14,,,
+Top 10 Run Scorers,6,RV Uthappa,Runs,3778.0,All batsmen (regular innings),143.0,3778.0,2870.0,29.52,131.64,,,
+Top 10 Run Scorers,7,CH Gayle,Runs,3626.0,All batsmen (regular innings),100.0,3626.0,2398.0,41.2,151.21,18.0,91.5,7.91
+Top 10 Run Scorers,8,S Dhawan,Runs,3561.0,All batsmen (regular innings),126.0,3561.0,2922.0,32.67,121.87,4.0,8.0,8.25
+Top 10 Run Scorers,9,MS Dhoni,Runs,3560.0,All batsmen (regular innings),143.0,3560.0,2604.0,37.87,136.71,,,
+Top 10 Run Scorers,10,AB de Villiers,Runs,3473.0,All batsmen (regular innings),118.0,3473.0,2344.0,38.16,148.17,,,
+Top 10 Wicket Takers,1,SL Malinga,Wickets,154.0,"All bowlers (bowler-credited wickets, regular innings)",25.0,88.0,99.0,5.5,88.89,154.0,426.33,6.87
+Top 10 Wicket Takers,2,A Mishra,Wickets,134.0,"All bowlers (bowler-credited wickets, regular innings)",51.0,340.0,363.0,11.72,93.66,134.0,439.83,7.41
+Top 10 Wicket Takers,3,Harbhajan Singh,Wickets,127.0,"All bowlers (bowler-credited wickets, regular innings)",84.0,799.0,561.0,16.31,142.42,127.0,486.5,6.96
+Top 10 Wicket Takers,4,PP Chawla,Wickets,126.0,"All bowlers (bowler-credited wickets, regular innings)",69.0,515.0,453.0,12.26,113.69,126.0,427.17,7.63
+Top 10 Wicket Takers,5,DJ Bravo,Wickets,122.0,"All bowlers (bowler-credited wickets, regular innings)",83.0,1262.0,999.0,22.95,126.33,122.0,336.33,8.19
+Top 10 Wicket Takers,6,B Kumar,Wickets,111.0,"All bowlers (bowler-credited wickets, regular innings)",34.0,158.0,157.0,8.32,100.64,111.0,330.17,7.08
+Top 10 Wicket Takers,7,A Nehra,Wickets,106.0,"All bowlers (bowler-credited wickets, regular innings)",22.0,41.0,62.0,5.86,66.13,106.0,318.0,7.85
+Top 10 Wicket Takers,8,R Vinay Kumar,Wickets,103.0,"All bowlers (bowler-credited wickets, regular innings)",45.0,304.0,271.0,10.86,112.18,103.0,349.67,8.3
+Top 10 Wicket Takers,9,Z Khan,Wickets,102.0,"All bowlers (bowler-credited wickets, regular innings)",32.0,117.0,141.0,8.36,82.98,102.0,366.67,7.59
+Top 10 Wicket Takers,10,R Ashwin,Wickets,100.0,"All bowlers (bowler-credited wickets, regular innings)",37.0,231.0,240.0,10.5,96.25,100.0,381.67,6.55
+Top 10 Batting Averages,1,CH Gayle,Batting Average,41.2,Minimum 20 innings & >= 1 dismissal,100.0,3626.0,2398.0,41.2,151.21,18.0,91.5,7.91
+Top 10 Batting Averages,2,DA Warner,Batting Average,40.55,Minimum 20 innings & >= 1 dismissal,114.0,4014.0,2824.0,40.55,142.14,,,
+Top 10 Batting Averages,3,LMP Simmons,Batting Average,39.96,Minimum 20 innings & >= 1 dismissal,29.0,1079.0,852.0,39.96,126.64,1.0,3.0,11.33
+Top 10 Batting Averages,4,SE Marsh,Batting Average,39.95,Minimum 20 innings & >= 1 dismissal,69.0,2477.0,1866.0,39.95,132.74,,,
+Top 10 Batting Averages,5,JP Duminy,Batting Average,39.86,Minimum 20 innings & >= 1 dismissal,73.0,1993.0,1596.0,39.86,124.87,23.0,110.0,7.25
+Top 10 Batting Averages,6,MEK Hussey,Batting Average,38.76,Minimum 20 innings & >= 1 dismissal,58.0,1977.0,1612.0,38.76,122.64,,,
+Top 10 Batting Averages,7,AB de Villiers,Batting Average,38.16,Minimum 20 innings & >= 1 dismissal,118.0,3473.0,2344.0,38.16,148.17,,,
+Top 10 Batting Averages,8,MS Dhoni,Batting Average,37.87,Minimum 20 innings & >= 1 dismissal,143.0,3560.0,2604.0,37.87,136.71,,,
+Top 10 Batting Averages,9,V Kohli,Batting Average,37.44,Minimum 20 innings & >= 1 dismissal,141.0,4418.0,3403.0,37.44,129.83,4.0,41.83,8.8
+Top 10 Batting Averages,10,KP Pietersen,Batting Average,37.07,Minimum 20 innings & >= 1 dismissal,36.0,1001.0,743.0,37.07,134.72,7.0,29.0,7.41
+Top 10 Strike Rates,1,AD Russell,Strike Rate,173.41,Minimum 300 balls faced,25.0,574.0,331.0,26.09,173.41,31.0,105.17,8.52
+Top 10 Strike Rates,2,GJ Maxwell,Strike Rate,164.39,Minimum 300 balls faced,56.0,1228.0,747.0,25.06,164.39,11.0,54.0,8.87
+Top 10 Strike Rates,3,KH Pandya,Strike Rate,158.42,Minimum 300 balls faced,20.0,480.0,303.0,36.92,158.42,16.0,71.17,7.15
+Top 10 Strike Rates,4,V Sehwag,Strike Rate,155.44,Minimum 300 balls faced,104.0,2728.0,1755.0,27.56,155.44,6.0,22.67,10.37
+Top 10 Strike Rates,5,CH Gayle,Strike Rate,151.21,Minimum 300 balls faced,100.0,3626.0,2398.0,41.2,151.21,18.0,91.5,7.91
+Top 10 Strike Rates,5,RR Pant,Strike Rate,151.21,Minimum 300 balls faced,24.0,564.0,373.0,25.64,151.21,,,
+Top 10 Strike Rates,6,AB de Villiers,Strike Rate,148.17,Minimum 300 balls faced,118.0,3473.0,2344.0,38.16,148.17,,,
+Top 10 Strike Rates,7,KA Pollard,Strike Rate,146.59,Minimum 300 balls faced,113.0,2344.0,1599.0,28.94,146.59,56.0,199.83,8.86
+Top 10 Strike Rates,8,JC Buttler,Strike Rate,145.98,Minimum 300 balls faced,24.0,527.0,361.0,25.1,145.98,,,
+Top 10 Strike Rates,9,YK Pathan,Strike Rate,145.49,Minimum 300 balls faced,133.0,2904.0,1996.0,29.63,145.49,41.0,188.17,7.4
+Top 10 Economical Bowlers,1,SP Narine,Economy Rate,6.33,Minimum 50 overs (300 legal balls),32.0,271.0,184.0,13.55,147.28,95.0,320.83,6.33
+Top 10 Economical Bowlers,2,R Ashwin,Economy Rate,6.55,Minimum 50 overs (300 legal balls),37.0,231.0,240.0,10.5,96.25,100.0,381.67,6.55
+Top 10 Economical Bowlers,3,A Kumble,Economy Rate,6.58,Minimum 50 overs (300 legal balls),17.0,35.0,47.0,11.67,74.47,45.0,160.83,6.58
+Top 10 Economical Bowlers,4,GD McGrath,Economy Rate,6.61,Minimum 50 overs (300 legal balls),3.0,4.0,5.0,4.0,80.0,12.0,54.0,6.61
+Top 10 Economical Bowlers,5,Rashid Khan,Economy Rate,6.63,Minimum 50 overs (300 legal balls),3.0,11.0,9.0,5.5,122.22,17.0,54.0,6.63
+Top 10 Economical Bowlers,6,M Muralitharan,Economy Rate,6.68,Minimum 50 overs (300 legal balls),9.0,20.0,30.0,3.33,66.67,63.0,254.0,6.68
+Top 10 Economical Bowlers,7,DW Steyn,Economy Rate,6.72,Minimum 50 overs (300 legal balls),35.0,166.0,158.0,7.55,105.06,92.0,343.0,6.72
+Top 10 Economical Bowlers,8,RE van der Merwe,Economy Rate,6.74,Minimum 50 overs (300 legal balls),15.0,159.0,141.0,14.45,112.77,21.0,73.83,6.74
+Top 10 Economical Bowlers,9,DL Vettori,Economy Rate,6.78,Minimum 50 overs (300 legal balls),17.0,121.0,113.0,15.12,107.08,28.0,129.5,6.78
+Top 10 Economical Bowlers,10,SL Malinga,Economy Rate,6.87,Minimum 50 overs (300 legal balls),25.0,88.0,99.0,5.5,88.89,154.0,426.33,6.87
