@@ -4,6 +4,33 @@ An end-to-end sports data analytics, relational SQL, and interactive Business In
 
 ---
 
+## Visual Demo & Walkthrough
+
+- **Demo Video:** [Watch the Dashboard Walkthrough on Google Drive](https://drive.google.com/drive/folders/1Y6MBakN5A9tLYE6w5uswSgmvmVMw7l1x)
+
+### 1. Overview
+![Overview](assets/demo/01_overview.jpg)
+
+### 2. Batting Analytics
+![Batting Analytics](assets/demo/02_batting_analytics.jpg)
+
+### 3. Bowling Analytics
+![Bowling Analytics](assets/demo/03_bowling_analytics.jpg)
+
+### 4. Player Comparison
+![Player Comparison](assets/demo/04_player_comparison.jpg)
+
+### 5. Season Analysis
+![Season Analysis](assets/demo/05_season_analysis.jpg)
+
+### 6. Team Analysis
+![Team Analysis](assets/demo/06_team_analysis.jpg)
+
+### 7. Venue Analysis
+![Venue Analysis](assets/demo/07_venue_analysis.jpg)
+
+---
+
 ## Key Features
 
 - **Cricket-Accurate Data Cleaning (`src/data_cleaning.py`):** Preserves raw data, standardizes franchise naming (`Rising Pune Supergiants` → `Rising Pune Supergiant`), imputes verified missing city metadata (`Dubai`), repairs 10th-ball over wrapping collisions without deleting valid deliveries, and validates run arithmetic and referential integrity.
