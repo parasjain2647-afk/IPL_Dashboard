@@ -140,15 +140,7 @@ This repository includes [render.yaml](render.yaml), [.python-version](.python-v
 
 ---
 
-## Visual Outputs & Architecture Previews
-
-### Database ER Diagram
-![IPL Analytics Oracle SQL ER Diagram](assets/ER_Diagram.png)
-
-### Sample EDA Visualizations
-| Matches per Season | Top 10 Run Scorers |
-| :---: | :---: |
-| ![Matches per Season](reports/01_matches_per_season.png) | ![Top 10 Run Scorers](reports/03_top_10_run_scorers.png) |
+(reports/03_top_10_run_scorers.png) |
 
 | Top 10 Wicket Takers | Dismissal Types |
 | :---: | :---: |
