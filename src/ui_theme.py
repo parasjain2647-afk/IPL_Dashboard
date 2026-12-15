@@ -6,14 +6,14 @@ import plotly.graph_objects as go
 import streamlit as st
 
 
-ACCENT_BLUE = "#38bdf8"
-ACCENT_TEAL = "#2dd4bf"
-ACCENT_AMBER = "#f59e0b"
+ACCENT_BLUE = "#60a5fa"
+ACCENT_TEAL = "#34d399"
+ACCENT_AMBER = "#fbbf24"
 ACCENT_CORAL = "#fb7185"
-ACCENT_INDIGO = "#818cf8"
+ACCENT_INDIGO = "#a78bfa"
 DARK_CARD_BG = "#111827"
-DARK_PLOT_BG = "rgba(17, 24, 39, 0.55)"
-GRID_COLOR = "#1e293b"
+DARK_PLOT_BG = "rgba(15, 23, 42, 0.42)"
+GRID_COLOR = "#263449"
 
 
 def inject_custom_css() -> None:
@@ -21,107 +21,127 @@ def inject_custom_css() -> None:
     st.markdown(
         """
         <style>
-        /* Global layout spacing */
-        .block-container {
-            padding-top: 1.6rem;
-            padding-bottom: 2.5rem;
-            max-width: 1400px;
+        :root { --line: rgba(148, 163, 184, .15); }
+        html, body, [class*="css"] { font-family: Inter, ui-sans-serif, system-ui, sans-serif; }
+        .stApp {
+            background:
+                radial-gradient(ellipse at 78% -15%, rgba(16, 185, 129, .13), transparent 38%),
+                radial-gradient(ellipse at 0% 20%, rgba(59, 130, 246, .08), transparent 35%),
+                #080d18;
         }
-        /* Sidebar styling */
+        .block-container {
+            padding-top: 2rem;
+            padding-bottom: 3rem;
+            max-width: 1500px;
+        }
         section[data-testid="stSidebar"] {
-            background: linear-gradient(180deg, #090e1a 0%, #0f172a 100%);
-            border-right: 1px solid #1e293b;
+            background: linear-gradient(180deg, #0b1220 0%, #0b101b 100%);
+            border-right: 1px solid var(--line);
+        }
+        section[data-testid="stSidebar"] > div { padding-top: 1.2rem; }
+        section[data-testid="stSidebar"] [data-testid="stNavSection"] {
+            border-bottom: 1px solid var(--line); padding-bottom: .7rem;
+        }
+        section[data-testid="stSidebar"] [data-testid="stMarkdownContainer"] p,
+        section[data-testid="stSidebar"] label { color: #aebbd0; }
+        section[data-testid="stSidebar"] [data-testid="stWidgetLabel"] p {
+            color: #d5deea; font-size: .82rem; font-weight: 600;
+        }
+        section[data-testid="stSidebar"] [data-baseweb="select"] > div,
+        section[data-testid="stSidebar"] input {
+            background: #101a2b; border-color: #28364b; border-radius: 10px;
+        }
+        section[data-testid="stSidebar"] [data-testid="stSubheader"] {
+            padding-top: .7rem; margin-bottom: .3rem;
         }
         .sidebar-brand {
-            padding: 0.75rem 0.85rem;
-            margin-bottom: 0.75rem;
-            border-radius: 10px;
-            background: linear-gradient(135deg, rgba(56, 189, 248, 0.14), rgba(45, 212, 191, 0.08));
-            border: 1px solid rgba(56, 189, 248, 0.28);
+            padding: 1rem; margin: .2rem 0 1rem; border-radius: 16px;
+            background: linear-gradient(135deg, rgba(16, 185, 129, .17), rgba(30, 41, 59, .55) 72%);
+            border: 1px solid rgba(52, 211, 153, .24);
+            box-shadow: 0 14px 34px rgba(0, 0, 0, .2);
         }
         .sidebar-brand h2 {
-            margin: 0;
-            font-size: 1.25rem;
-            font-weight: 800;
-            letter-spacing: 0.02em;
-            color: #f8fafc;
+            margin: 0; font-size: 1.18rem; font-weight: 800;
+            letter-spacing: -.025em; color: #f8fafc;
         }
         .sidebar-brand p {
-            margin: 0.2rem 0 0 0;
-            font-size: 0.76rem;
-            color: #94a3b8;
+            margin: .35rem 0 0; font-size: .73rem; color: #a7b8ca;
+            letter-spacing: .025em;
         }
-        /* Page header banner */
         .page-hero {
-            padding: 1.15rem 1.4rem;
-            margin-bottom: 1.25rem;
-            border-radius: 14px;
-            background: linear-gradient(135deg, #111827 0%, #0f172a 65%, rgba(56, 189, 248, 0.12) 100%);
-            border: 1px solid #1e293b;
-            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.28);
+            position: relative; overflow: hidden;
+            padding: 1.55rem 1.7rem; margin-bottom: 1.45rem; border-radius: 20px;
+            background: linear-gradient(112deg, rgba(17, 28, 45, .98) 0%, rgba(13, 26, 39, .96) 62%, rgba(6, 95, 70, .34) 100%);
+            border: 1px solid rgba(148, 163, 184, .17);
+            box-shadow: 0 18px 48px rgba(0, 0, 0, .24);
+        }
+        .page-hero:after {
+            content: ""; position: absolute; right: -42px; top: -110px;
+            width: 270px; height: 270px; border-radius: 50%;
+            border: 1px solid rgba(52, 211, 153, .14);
+            box-shadow: 0 0 0 28px rgba(52, 211, 153, .025), 0 0 0 58px rgba(52, 211, 153, .02);
+            pointer-events: none;
         }
         .page-badge {
-            display: inline-block;
-            padding: 0.18rem 0.6rem;
-            margin-bottom: 0.45rem;
-            border-radius: 999px;
-            font-size: 0.72rem;
-            font-weight: 700;
-            letter-spacing: 0.06em;
-            text-transform: uppercase;
-            color: #38bdf8;
-            background: rgba(56, 189, 248, 0.14);
-            border: 1px solid rgba(56, 189, 248, 0.3);
+            display: inline-flex; align-items: center; gap: .45rem;
+            padding: .27rem .7rem; margin-bottom: .65rem; border-radius: 999px;
+            font-size: .68rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase;
+            color: #6ee7b7; background: rgba(16, 185, 129, .1);
+            border: 1px solid rgba(52, 211, 153, .22);
         }
+        .page-badge:before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: #34d399; box-shadow: 0 0 10px #34d399; }
         .page-hero h1 {
-            margin: 0;
-            font-size: 1.75rem;
-            font-weight: 800;
-            color: #f8fafc;
-            line-height: 1.25;
+            position: relative; z-index: 1; margin: 0; font-size: clamp(1.7rem, 3vw, 2.35rem);
+            font-weight: 800; letter-spacing: -.045em; color: #f8fafc; line-height: 1.15;
         }
         .page-hero p {
-            margin: 0.35rem 0 0 0;
-            font-size: 0.94rem;
-            color: #94a3b8;
+            position: relative; z-index: 1; max-width: 850px; margin: .55rem 0 0;
+            font-size: .9rem; line-height: 1.6; color: #a9b8ca;
         }
-        /* KPI cards */
         .kpi-card {
-            background: #111827;
-            border: 1px solid #1e293b;
-            border-top: 3px solid var(--kpi-accent, #38bdf8);
-            border-radius: 12px;
-            padding: 0.95rem 1.05rem;
-            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.22);
-            height: 100%;
+            position: relative; overflow: hidden; min-height: 112px;
+            background: linear-gradient(145deg, rgba(20, 31, 49, .96), rgba(13, 21, 35, .96));
+            border: 1px solid rgba(148, 163, 184, .14);
+            border-top: 2px solid var(--kpi-accent, #60a5fa); border-radius: 15px;
+            padding: 1rem 1.05rem; box-shadow: 0 10px 24px rgba(0, 0, 0, .17);
+            height: 100%; transition: transform .18s ease, border-color .18s ease;
         }
+        .kpi-card:after { content: ""; position:absolute; right:-28px; bottom:-55px; width:100px; height:100px; border-radius:50%; background:var(--kpi-accent); opacity:.055; filter:blur(2px); }
+        .kpi-card:hover { transform: translateY(-2px); border-color: rgba(148, 163, 184, .28); }
         .kpi-label {
-            font-size: 0.76rem;
-            font-weight: 600;
-            text-transform: uppercase;
-            letter-spacing: 0.05em;
-            color: #94a3b8;
-            margin-bottom: 0.3rem;
+            font-size: .69rem; font-weight: 700; text-transform: uppercase;
+            letter-spacing: .085em; color: #9aaac0; margin-bottom: .45rem;
         }
         .kpi-value {
-            font-size: 1.65rem;
-            font-weight: 800;
-            color: #f8fafc;
-            line-height: 1.2;
+            font-size: clamp(1.45rem, 2vw, 1.8rem); font-weight: 800;
+            color: #f8fafc; line-height: 1.1; letter-spacing: -.04em;
         }
         .kpi-sub {
-            margin-top: 0.3rem;
-            font-size: 0.78rem;
-            color: #64748b;
+            margin-top: .5rem; font-size: .72rem; color: #8292a8;
         }
-        /* Section titles */
         .section-heading {
-            font-size: 1.1rem;
-            font-weight: 700;
-            color: #e2e8f0;
-            margin: 0.85rem 0 0.5rem 0;
-            padding-left: 0.55rem;
-            border-left: 3px solid #38bdf8;
+            display:flex; align-items:center; gap:.55rem;
+            font-size: 1.02rem; font-weight: 750; color: #e6edf7;
+            margin: 1.15rem 0 .65rem; padding: .15rem 0 .15rem .7rem;
+            border-left: 3px solid #34d399; letter-spacing: -.015em;
+        }
+        div[data-testid="stPlotlyChart"] > div {
+            border: 1px solid rgba(148, 163, 184, .1); border-radius: 14px; overflow: hidden;
+        }
+        div[data-testid="stAlert"] { border-radius: 12px; }
+        div[data-testid="stDownloadButton"] button, .stButton button {
+            border-radius: 10px; border: 1px solid rgba(52, 211, 153, .3);
+            background: rgba(16, 185, 129, .1); color: #a7f3d0; font-weight: 650;
+            transition: all .18s ease;
+        }
+        div[data-testid="stDownloadButton"] button:hover, .stButton button:hover {
+            border-color: rgba(52, 211, 153, .65); background: rgba(16, 185, 129, .18); color: #ecfdf5;
+        }
+        hr { border-color: var(--line); }
+        @media (max-width: 700px) {
+            .block-container { padding-top: 1rem; }
+            .page-hero { padding: 1.2rem; border-radius: 16px; }
+            .kpi-card { min-height: 100px; padding: .85rem; }
         }
         </style>
         """,
@@ -135,8 +155,8 @@ def render_sidebar_brand() -> None:
         st.markdown(
             """
             <div class="sidebar-brand">
-                <h2>🏏 IPL Analytics</h2>
-                <p>IPL Performance Analytics • 2008–2017</p>
+                <h2>IPL Analytics</h2>
+                <p>TOURNAMENT INTELLIGENCE | 2008-2017</p>
             </div>
             """,
             unsafe_allow_html=True,
