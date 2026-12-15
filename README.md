@@ -139,11 +139,3 @@ This repository includes [render.yaml](render.yaml), [.python-version](.python-v
 - **Start Command:** `streamlit run app.py --server.address 0.0.0.0 --server.port $PORT`
 
 ---
-
-(reports/03_top_10_run_scorers.png) |
-
-| Top 10 Wicket Takers | Dismissal Types |
-| :---: | :---: |
-| ![Top 10 Wicket Takers](reports/04_top_10_wicket_takers.png) | ![Dismissal Types](reports/08_dismissal_types.png) |
-
-*(Run `streamlit run app.py` locally to explore the interactive 7-page dark-themed Streamlit dashboard.)*
